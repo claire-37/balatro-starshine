@@ -13,4 +13,4 @@ This mod was not designed for compatiblity with other mods. Some stuff may break
 
 2: Download the latest release of Steamodded, and place it in %AppData%\Balatro\mods : https://github.com/Steamodded/smods
 
-3: Download the latest release of Starshine, and extract the folder into %AppData%\Balatro\mods : (X)
+3: Download the latest release of Starshine, and extract the folder into %AppData%\Balatro\mods : https://github.com/claire-37/balatro-starshine/releases
